@@ -15,7 +15,8 @@ permissions:
 
 jobs:
   preprocess:
-    runs-on: ubuntu-latest
+    # Pinned: Python 3.12.7 builds are not published for ubuntu-latest (26.04)
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v4
